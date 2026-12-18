@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>拾光 · Codex 会话库</title>
+  <link rel="icon" href="face.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <aside id="rail">
+    <a href="/" class="brand"><img src="face.png" alt=""><strong>拾光</strong><span>Codex 会话库</span></a>
+    <div class="rail-scroll">
+      <nav id="scopes" aria-label="会话分类"></nav>
+      <button class="row" id="browse-days" data-action="browse-days" aria-expanded="false" aria-controls="day-browser">
+        <i data-icon="CalendarDays"></i>按日期<small></small><i data-icon="ChevronDown"></i>
+      </button>
+      <section id="day-browser" aria-label="按日期选择会话" hidden>
+        <div class="month-switch">
+          <button class="icon-button" data-action="older-month" aria-label="上一个聊天月份"><i data-icon="ChevronLeft"></i></button>
+          <select id="day-month" aria-label="选择聊天月份"></select>
+          <button class="icon-button" data-action="newer-month" aria-label="下一个聊天月份"><i data-icon="ChevronRight"></i></button>
+        </div>
+        <div id="day-list"></div>
+        <button class="link" data-action="clear-date" hidden>清除日期筛选</button>
+      </section>
+      <div class="divide"></div>
+      <div class="section-label">我的标签<button data-action="new" class="icon-button" aria-label="添加标签" title="添加标签"><i data-icon="Plus"></i></button></div>
+      <div id="labels"></div>
+    </div>
+    <footer>
+      <button class="row" data-action="help"><i data-icon="CircleHelp"></i>使用帮助</button>
+      <div class="sync"><b></b><span id="status">正在读取本机记录</span><button class="icon-button" data-action="refresh" aria-label="刷新会话" title="刷新会话"><i data-icon="RefreshCw"></i></button></div>
+    </footer>
+  </aside>
+  <div class="shade" data-action="close-rail"></div>
+  <main>
+    <header class="hero">
+      <div class="reader" aria-hidden="true"></div>
+      <div class="headline"><button class="icon-button mobile" data-action="menu" aria-label="打开侧栏"><i data-icon="Menu"></i></button><h1 id="heading">全部会话</h1><span id="total"></span></div>
+      <div class="search">
+        <i data-icon="Search"></i>
+        <input id="search" type="search" maxlength="4096" placeholder="搜索标题、聊天内容、链接或标签…" autocomplete="off" spellcheck="false" aria-label="搜索会话">
+        <button hidden id="reset-search" class="icon-button" data-action="clear-search" aria-label="清空搜索"><i data-icon="X"></i></button>
+        <kbd>⌘ K</kbd>
+      </div>
+    </header>
+    <div class="workspace">
+      <section class="feed">
+        <div id="filters"></div>
+        <div class="tools">
+          <div id="recent" aria-label="按最近聊天日期筛选"></div>
+          <button data-action="filters" class="small-filter"><i data-icon="SlidersHorizontal"></i>筛选</button>
+          <button data-action="sort" id="sort"></button>
+          <div class="view-switch">
+            <button class="icon-button" data-action="normal" aria-label="卡片视图" title="卡片视图"><i data-icon="LayoutList"></i></button>
+            <button class="icon-button" data-action="compact" aria-label="紧凑视图" title="紧凑视图"><i data-icon="List"></i></button>
+          </div>
+        </div>
+        <div id="daily-summary" hidden></div>
+        <div id="timeline"><div class="blank">正在整理本机会话…</div></div>
+        <div id="more"></div>
+      </section>
+      <aside id="right">
+        <div class="panel" id="calendar"></div>
+        <div class="panel" id="projects"></div>
+      </aside>
+    </div>
+  </main>
+  <div popover="auto" id="picker"></div>
+  <div popover="manual" id="history" role="dialog" aria-label="这条会话的聊天日历"></div>
+  <dialog id="modal"></dialog>
+  <dialog id="detail"></dialog>
+  <div id="notice" role="status"></div>
+</body>
+</html>

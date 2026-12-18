@@ -1,0 +1,32 @@
+# macOS and local builds
+.DS_Store
+._*
+*.app/
+*.dSYM/
+.build/
+build/
+dist/
+python-path
+*.zip
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+
+# Local data and credentials
+.codex/
+sessions/
+archived_sessions/
+*.sqlite*
+*.db
+*.db-*
+*.jsonl
+*.jsonl.zst
+*.log
+.env
+.env.*
+*.pem
+*.key

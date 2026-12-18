@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c2e6ff">
+  <title>拾光 · 翻翻 Mac 上的 Codex 聊天记录</title>
+  <meta name="description" content="点开桌面小猫，搜半句还记得的话，翻翻那天的记录，再回到 Codex 接着聊。拾光在你的 Mac 上运行。">
+  <meta property="og:title" content="拾光 · 上次和 Codex 聊到哪儿了？">
+  <meta property="og:description" content="一只住在 Mac 桌面上的小猫，帮你翻出想找的那段聊天。">
+  <meta property="og:image" content="https://shiguang.gyq-me.top/preview.png">
+  <link rel="canonical" href="https://shiguang.gyq-me.top/">
+  <link rel="icon" href="assets/face.png">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+  <header id="top">
+    <nav class="wrap" aria-label="主导航">
+      <a class="logo" href="#top"><img src="assets/face.png" alt="" width="54" height="42">拾光</a>
+      <a href="#demo">试一试</a>
+      <a href="#install">安装</a>
+      <a class="questions" href="#faq">常见问题</a>
+      <a class="github" href="https://github.com/guoyunquan/shiguang">
+        <svg aria-hidden="true" class="gh" viewBox="0 0 24 24"><path d="M12 1.2a10.9 10.9 0 0 0-3.44 21.24c.55.1.75-.24.75-.53v-2.03c-3.05.66-3.69-1.29-3.69-1.29-.49-1.26-1.21-1.59-1.21-1.59-1-.68.07-.67.07-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.67 2.56 1.19 3.18.91.1-.7.38-1.19.7-1.46-2.44-.28-5-1.22-5-5.43 0-1.2.42-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .92-.3 3.01 1.12a10.5 10.5 0 0 1 5.49 0c2.09-1.42 3.01-1.12 3.01-1.12.6 1.51.22 2.63.11 2.91.71.77 1.14 1.75 1.14 2.95 0 4.22-2.58 5.15-5.02 5.43.4.34.75 1 .75 2.03v2.97c0 .3.2.64.76.53A10.9 10.9 0 0 0 12 1.2Z"/></svg>
+        GitHub <svg aria-hidden="true"><use href="assets/icons.svg#ArrowUpRight"/></svg>
+      </a>
+    </nav>
+    <div class="scene wrap">
+      <div class="intro">
+        <h1>上次和 Codex<br><em>聊到哪儿了？</em></h1>
+        <p>拾光是住在 Mac 桌面上的一只小猫。<br>点开它，搜半句原话，或者翻翻昨天的记录。<br>找到那段聊天，就能回到 Codex 接着聊。</p>
+        <div class="actions">
+          <a class="button primary" href="#install"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 1 1 1h14q1 0 1-1v-3"/></svg>安装拾光</a>
+          <a class="button" href="#demo"><svg aria-hidden="true"><use href="assets/icons.svg#Search"/></svg>试试搜索</a>
+        </div>
+      </div>
+      <a class="cat" href="#demo" aria-label="点小猫，试着找一段聊天">
+        <span>点我翻翻看<span aria-hidden="true"> ♥</span></span>
+        <img src="assets/cat.png" alt="抱着一本蓝书的橘猫" width="80" height="68">
+        <img class="blink" src="assets/blink.png" alt="" width="80" height="68">
+        <i></i><i></i><i></i>
+      </a>
+    </div>
+    <div class="land" aria-hidden="true"></div>
+    <svg aria-hidden="true" viewBox="0 0 116 32" class="cloud">
+      <path fill="#fff" stroke="none" d="M0 28h8v-5h15v-3h7v-8h5V7h7V3h5V0h19v4h7v5h4v4h6v-2h8v3h5v5h4v5h11v4h5v4H0Z"/>
+    </svg>
+  </header>
+
+  <main>
+    <section id="demo" class="wrap">
+      <div class="section-head">
+        <h2>还记得哪几个字？</h2>
+        <p>搜搜 <button type="button" class="example" data-query="小鱼干">小鱼干</button>，或者点「昨天」翻翻看。</p>
+      </div>
+      <div class="window">
+        <div class="bar"><i aria-hidden="true"></i>拾光 · 示例会话<button id="reset">重置演示</button></div>
+        <div class="app">
+          <aside aria-label="示例会话分类">
+            <div class="brand"><img src="assets/face.png" width="34" height="26" alt="">拾光</div>
+            <button data-scope="all" aria-pressed="true"><svg aria-hidden="true"><use href="assets/icons.svg#MessagesSquare"/></svg>全部会话<small></small></button>
+            <button data-scope="fav" aria-pressed="false"><svg aria-hidden="true"><use href="assets/icons.svg#Star"/></svg>我的收藏<small></small></button>
+            <div class="labels">我的标签</div>
+            <button data-scope="开发" aria-pressed="false"><i></i>开发<small></small></button>
+            <button data-scope="生活" aria-pressed="false"><i></i>生活<small></small></button>
+          </aside>
+          <div class="inbox">
+            <div class="banner">
+              <label class="search"><svg aria-hidden="true"><use href="assets/icons.svg#Search"/></svg>
+                <input id="query" type="search" maxlength="100" placeholder="搜索示例聊天…" aria-label="搜索示例聊天" autocomplete="off" spellcheck="false">
+                <kbd>⌘ K</kbd>
+              </label>
+              <img src="assets/cat.png" alt="" width="80" height="68">
+            </div>
+            <div class="filters" aria-label="示例日期筛选">
+              <button data-day="all" aria-pressed="true">全部</button>
+              <button data-day="0" aria-pressed="false">今天</button>
+              <button data-day="1" aria-pressed="false">昨天</button>
+              <button data-day="2" aria-pressed="false">前天</button>
+              <small id="count" role="status"></small>
+            </div>
+            <div id="list"><noscript>打开 JavaScript 就能试用搜索和收藏。安装步骤在下方。</noscript></div>
+          </div>
+        </div>
+      </div>
+      <p class="caption">这里放了三段虚构的聊天。你输入的文字只在这个页面里用，刷新就清空了。</p>
+      <div class="features">
+        <article>
+          <svg aria-hidden="true" viewBox="0 0 32 32"><path fill="#29345b" d="M4 5h3V2h3v3h12V2h3v3h3v2h2v21h-2v2H4v-2H2V7h2Z"/><path fill="#fff" d="M4 12h24v16H4z"/><path fill="#ff9085" d="M4 7h3v2h3V7h12v2h3V7h3v4H4z"/><path fill="#95a9de" d="M8 15h3v3H8zm6 0h3v3h-3zm-6 6h3v3H8zm6 0h3v3h-3z"/><path fill="#ff7561" d="M19 20h2v1h1v-1h2v3h-1v1h-1v1h-1v-1h-1v-1h-1z"/></svg>
+          <h3>只记得是上周三</h3>
+          <p>打开日历，点一下那天。就算这段聊天断断续续聊了好几周，也只占一张卡片。</p>
+        </article>
+        <article>
+          <svg aria-hidden="true" viewBox="0 0 32 32"><path fill="#353454" d="M14 2h4v2h2v5h2v2h8v6h-2v2h-3v2h-2v3h2v6h-6v-2h-3v-2h-2v2h-3v2H6v-6h2v-5H5v-2H2v-6h8V9h2V4h2Z"/><path fill="#ffd55c" d="M14 6h4v5h2v2h8v2h-2v2h-3v2h-2v6h2v3h-2v-2h-3v-2h-5v2H9v2H8v-3h2v-8H7v-2H4v-2h8v-2h2Z"/><path fill="#fff5ab" d="M14 10h2v4h-2v1h-3v-2h3Z"/></svg>
+          <h3>这段以后还要用</h3>
+          <p>点亮星星，下次从收藏里找。也可以自己起个标签，像「常用命令」或「周末再做」。</p>
+        </article>
+        <article>
+          <svg aria-hidden="true" viewBox="0 0 32 32"><path fill="#273556" d="M3 3h26v2h2v19h-2v2H19v2h4v2H9v-2h4v-2H3v-2H1V5h2Z"/><path fill="#96caff" d="M3 5h26v16H3z"/><path fill="#f6fcff" d="M3 21h26v3H3z"/><path fill="#344877" d="M10 10h2v5h-2zm10 0h2v5h-2zm-6 6h4v2h-4z"/><path fill="#fff" d="M5 7h4v2H5z"/></svg>
+          <h3>找到了，接着聊</h3>
+          <p>先在拾光里读几句。确认是想找的那条，点「在 Codex 打开」，就能回到原来的会话。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="install">
+      <div class="wrap narrow">
+        <h2>把小猫接到桌面上</h2>
+        <p>准备一台运行 macOS 13 或更新系统的 Mac，装好 Google Chrome 和 Codex 桌面版，在 Codex 里聊过至少一次。</p>
+        <ol>
+          <li>
+            <h3>准备编译工具和 Python 3.14</h3>
+            <p>打开「终端」，按需运行下面两条命令。已经装好的可以跳过。第一条会弹出安装窗口，等它装完再继续。第二条用到了 <a href="https://brew.sh/zh-cn/">Homebrew</a>。</p>
+            <div class="cmd"><pre><code>xcode-select --install</code></pre><button class="copy">复制</button></div>
+            <div class="cmd"><pre><code>brew install python@3.14</code></pre><button class="copy">复制</button></div>
+          </li>
+          <li>
+            <h3>下载源码，启动拾光</h3>
+            <p>在终端里运行这三行。完成后，拾光会出现在你个人的「应用程序」文件夹里。</p>
+            <div class="cmd"><pre><code>git clone https://github.com/guoyunquan/shiguang.git
+cd shiguang
+make run</code></pre><button class="copy">复制</button></div>
+            <p class="alt">连不上 GitHub？也可以<a href="/shiguang.zip" download>直接下载源码包</a>，解压后在文件夹里打开终端，运行 <code>make run</code>。</p>
+          </li>
+          <li><h3>点一下桌面上的猫</h3><p>Chrome 会打开你的会话库。小猫挡住了代码？把它拖到旁边，或者右键隐藏它，改从菜单栏打开。</p></li>
+        </ol>
+        <div id="feedback" role="status"></div>
+      </div>
+    </section>
+
+    <section id="faq" class="wrap narrow">
+      <h2>你可能还想问</h2>
+      <details><summary>我的聊天会传到这个网站吗？</summary><p>不会。拾光只读这台 Mac 里已有的 Codex 记录。搜索在本机完成，收藏和标签也存在本机。退出拾光，本地服务就停了。</p></details>
+      <details><summary>为什么有些聊天找不到？</summary><p>先清掉日期、项目和标签筛选，再搜原话里的几个字。拾光能看到多少，取决于 Codex 在这台 Mac 上保存了哪些记录，以及本地文件的格式。</p></details>
+      <details><summary>点日期能回到 Codex 里的那一行吗？</summary><p>可以在拾光里翻到当天的消息。跳回 Codex 时打开的是整段会话，具体滚到哪里由 Codex 决定。</p></details>
+      <details><summary>有 Windows 版或现成的安装包吗？</summary><p>目前只有 Mac 版，需要用源码在自己的电脑上编译。装好以后直接打开「拾光」就行，每次启动不用敲命令。</p></details>
+      <details><summary>怎么更新和卸载？</summary><p>先从菜单栏退出拾光。更新时在源码目录运行 <code>git pull</code> 和 <code>make run</code>，用压缩包安装的可以重新下载。卸载时移除 <code>~/Applications/拾光.app</code>。标签和收藏单独保存在 <code>~/Library/Application Support/ChatShelf/</code>。</p></details>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="#top" class="logo"><img src="assets/face.png" alt="" width="54" height="42">拾光</a>
+    <a href="https://github.com/guoyunquan/shiguang">查看源码 ↗</a>
+    <a href="https://github.com/guoyunquan/shiguang/issues">反馈问题 ↗</a>
+  </footer>
+  <dialog id="preview" aria-labelledby="chat-title">
+    <form method="dialog"><button aria-label="关闭示例会话"><svg aria-hidden="true"><use href="assets/icons.svg#X"/></svg></button></form>
+    <strong>示例会话</strong><h3 id="chat-title"></h3>
+    <div class="days"></div><div class="messages"></div>
+    <p>装好拾光后，这里还能一键回到 Codex 继续聊。</p>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 162" preserveAspectRatio="none" shape-rendering="crispEdges">
+  <defs>
+    <g id="cloud">
+      <path fill="#fff" d="M0 23h6v-4h8v-3h3v-5h5V8h9V4h5V0h15v3h6v5h4v7h3v-3h10v4h7v5h10v4H0Z"/>
+      <path fill="#e8f6ff" d="M8 23h20v-3h8v-2h13v4h13v-2h7v3h16v2H8Z"/>
+    </g>
+    <g id="tree">
+      <path fill="#699b9c" d="M4 0h4v4h2v5h2v10H0V9h2V4h2Z"/>
+      <path fill="#91c8a5" d="M4 0h4v4h2v2H7v6H5v3H0V9h2V4h2Z"/>
+    </g>
+    <g id="woods">
+      <use href="#tree" x="0" y="4"/><use href="#tree" x="13" y="2"/><use href="#tree" x="24" y="6"/>
+      <use href="#tree" x="32" y="1"/><use href="#tree" x="6" y="7"/><use href="#tree" x="41" y="3"/>
+    </g>
+    <g id="bush">
+      <path fill="#57a879" d="M0 19v-8h4V6h3V4h4V1h14v3h4v4h7v3h4v4h2v5Z"/>
+      <path fill="#82ca77" d="M0 15v-4h4V6h3V4h4V1h14v3h4v4h7v3h-7v3h-9v-4h-4v3h-6v3H6v-1Z"/>
+      <path fill="#b5df70" d="M5 9V6h5V3h6v3h-4v3Zm13-6h5v3h-5zm4 4h5v3h-5zM1 11h3v3H1z"/>
+    </g>
+    <g id="picket">
+      <path fill="#b28160" d="M0 1h2V0h4v2h2v23H0Z"/>
+      <path fill="#fbd598" d="M1 1h4v2h1v20H1Z"/>
+      <path fill="#ffefbf" d="M0 2h2v18H0Zm2-2h3v2H2Z"/>
+      <path fill="#b28160" d="M3 7h2v2H3zm0 9h2v2H3z"/>
+    </g>
+    <g id="fence">
+      <path fill="#b28160" d="M0 5h132v6H0zm0 10h132v5H0z"/>
+      <path fill="#facf8e" d="M0 5h132v4H0zm0 10h132v3H0z"/>
+      <path fill="#ffedb3" d="M0 5h132v1H0zm0 10h132v1H0z"/>
+      <use href="#picket" x="6"/><use href="#picket" x="35"/><use href="#picket" x="64"/><use href="#picket" x="93"/><use href="#picket" x="122"/>
+    </g>
+    <g id="tuft">
+      <path fill="#63ae65" d="M0 0h2v2h2v2h1V1h2v2h2V1h2v3H9v2H3V4H2V2H0Z"/>
+      <path fill="#cef184" d="M12 0h2v3h-2zm5 4h4v2h-4z"/>
+    </g>
+    <g id="daisy">
+      <path fill="#58964e" d="M4 5h2v6h1V9h3v2H9v1H6v2H4v-2H2v-2H0V8h3v2h1Z"/>
+      <path fill="currentColor" d="M3 0h4v2h3v4H7v2H3V6H0V2h3Z"/>
+      <path fill="#ffbd3a" d="M3 3h4v3H3Z"/>
+    </g>
+    <g id="patch" color="white">
+      <use href="#tuft" y="7"/>
+      <use href="#daisy" x="9" y="1"/>
+      <use href="#daisy" x="22" y="6" color="#ffd974"/>
+      <use href="#tuft" x="29" y="6"/>
+      <use href="#daisy" x="43" y="0"/>
+      <use href="#tuft" x="53" y="11"/>
+      <use href="#daisy" x="63" y="1" color="#ffa5aa"/>
+    </g>
+    <g id="leaves">
+      <path fill="#3c9274" d="M0 30V13h6V7h5V3h8V0h21v5h7v5h9v7h8v14h-4v6H48v4h-8v4H24v-5h-6v-4H9v-6Z"/>
+      <path fill="#71b957" d="M0 24V13h6V7h5V3h8V0h21v5h7v5h9v7h8v7h-7v5H45v-5h-5v7h-6v3H24v-4h-6v-5h-6v4H5v-5Z"/>
+      <path fill="#abd857" d="M0 19v-6h6V7h5V3h8V0h21v5h7v5H37v4H25v-4h-5v5h-8v4Zm27 2h7v-3h4v7h-5v3h-6Zm19-4h6v4h-6ZM9 21h5v3H9Z"/>
+      <path fill="#d6eb69" d="M5 12h6V7h7v4h-5v4H5Zm16-9h6v4h-6Zm8 3h6v4h-6Z"/>
+    </g>
+  </defs>
+  <use href="#cloud" x="-28" y="39"/>
+  <use href="#cloud" x="242" y="54"/>
+  <use href="#cloud" x="460" y="24"/>
+  <path fill="#b6dcdd" d="M0 80h29v3h25v4h23v5h63v4h88v-7h20v-4h8v-3h12v-4h15v-4h19v-3h29v3h16v3h10v3h13v4h21v-6h25v-6h24v-5h29v4h14v3h16v-6h13v-6h17v-4h21v-6h50v65H0Z"/>
+  <path fill="#99ccc9" d="M0 89h44v3h47v3h27v6h97v-4h40v-5h18v-4h22v4h28v-4h22v-5h15v-3h28v4h35v-4h27v-4h22v5h18v-5h36v-8h35v-5h39v60H0Z"/>
+  <path fill="#91d3ef" d="M0 99h600v42H0z"/>
+  <path fill="#c1e8f4" d="M0 99h600v2H0zm200 7h23v2h-23zm62 6h36v2h-36zm-98 3h30v2h-30zm151-11h42v2h-42zm-80 16h27v2h-27zm59-4h23v2h-23z"/>
+  <path fill="#fffde8" d="M234 104h10v2h-10zm96 5h10v2h-10zm-52-2h8v1h-8zm-65 7h14v2h-14zm47 2h6v1h-6z"/>
+  <path fill="#e2805e" d="M295 105h17v2h-2v2h-13v-2h-2Z"/>
+  <path fill="#fffef0" d="M302 89h2v14h-10v-3h2v-3h2v-3h2v-3h2Zm4 4h2v3h2v3h2v4h-6Z"/>
+  <use href="#woods" x="0" y="79"/><use href="#woods" x="48" y="85"/><use href="#woods" x="90" y="90"/>
+  <use href="#woods" x="352" y="84"/><use href="#woods" x="392" y="80"/><use href="#woods" x="476" y="79"/><use href="#woods" x="524" y="70"/>
+  <path fill="#82c687" d="M0 91h27v3h25v4h32v2h21v4h22v3h35v3h10v3h-46v12H0Zm600-9h-56v3h-20v6h-40v3h-58v4h-21v4h-42v3h-17v4h-20v4h274Z"/>
+  <path fill="#baea81" d="M0 103h90v4h36v4h11v5h30v3h33v2h20v5h55v-3h22v-3h23v-5h29v-4h28v-3h47v-4h39v-4h51V90h86v72H0Z"/>
+  <use href="#bush" x="-13" y="83"/><use href="#bush" x="14" y="90"/><use href="#bush" x="52" y="98"/>
+  <use href="#bush" x="488" y="96"/><use href="#bush" x="511" y="87"/><use href="#bush" x="554" y="84"/>
+  <path fill="#9b6555" d="M539 115v-5h9v-6h7V93h6V65h-8v-7h-7v-8h-5V34h7v10h6v7h9V23h22v44h5v26h3v10h7v15Z"/>
+  <path fill="#c38958" d="M549 111v-5h9v-6h5V67h7V51h7v43h-5v10h-7v5h-8v2Z"/>
+  <path fill="#765654" d="M543 34h4v12h-4zm38 28h4v24h-4zm0 31h7v11h5v4h-9v-5h-3z"/>
+  <use href="#leaves" x="564" y="23"/><use href="#leaves" x="521" y="17"/>
+  <use href="#leaves" x="494" y="0"/><use href="#leaves" x="545" y="-12"/><use href="#leaves" x="578" y="5"/>
+  <use href="#fence" x="-25" y="104"/><use href="#fence" x="495" y="100"/>
+  <use href="#bush" x="575" y="94"/><use href="#bush" x="550" y="104"/>
+  <path fill="#91d369" d="M0 116h40v3h43v3h43v4h46v3h49v3h36v-4h68v-4h40v-6h44v-3h43v-3h47v4h53v-4h48v50H0Z"/>
+  <path fill="#7bc662" d="M0 132h34v4h22v-3h15v5h41v5h29v-4h23v4h51v4h85v-4h26v-4h48v-3h29v-3h35v-3h48v2h26v-5h24v-4h64v39H0Z"/>
+  <path fill="#5da96a" d="M0 151h22v4h21v-3h16v6h68v-2h26v2h142v-3h43v-3h11v3h124v-4h42v-3h37v2h25v-3h23v15H0Z"/>
+  <use href="#patch" x="-6" y="115"/><use href="#patch" x="77" y="127"/>
+  <use href="#patch" x="24" y="140"/><use href="#patch" x="160" y="137"/>
+  <use href="#patch" x="272" y="129"/><use href="#patch" x="353" y="136"/>
+  <use href="#patch" x="465" y="130"/><use href="#patch" x="541" y="118"/>
+  <use href="#patch" x="551" y="138"/><use href="#tuft" x="4" y="137"/>
+  <use href="#tuft" x="125" y="151"/><use href="#tuft" x="210" y="132"/>
+  <use href="#tuft" x="249" y="143"/><use href="#tuft" x="311" y="150"/>
+  <use href="#tuft" x="427" y="145"/><use href="#tuft" x="517" y="150"/>
+  <path fill="#fffcf3" d="M0 157h12v2h34v-2h19v3h65v-2h40v2h39v-3h16v3h77v-2h31v2h46v-3h22v2h58v-3h29v3h61v-3h23v2h28v5H0Z"/>
+</svg>
